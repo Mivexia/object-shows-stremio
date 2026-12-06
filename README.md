@@ -59,7 +59,7 @@ I wanted an easy way to watch object shows in Stremio using YouTube, and it turn
 
 This addon doesn't host any videos. It simply points Stremio to YouTube uploads.
 
-Thanks to the creators of these shows for making them, and to [Object Stream Community](https://www.objectstreamcommunity.com) for inspiring this project.
+Thanks to the creators of these shows for making them, and to [Object Stream Community](https://www.objectstreamcommunity.com) for inspiring me to make this project.
 
 ## Disclaimer
 
