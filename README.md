@@ -4,7 +4,7 @@ A fan-made Stremio addon for watching object shows through YouTube.
 
 This project was inspired by [Object Stream Community](https://www.objectstreamcommunity.com), but is an independent fan project and is not affiliated with them.
 
-## Supported Shows
+## Supported Shows (19 Supported, 1 Planned)
 
 - ✅ [Battle for Dream Island (BFDI)](https://web.strem.io/#/detail/series/tt5747554?)
 - ✅ [Inanimate Insanity](https://web.strem.io/#/detail/series/tt3822326)
