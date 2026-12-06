@@ -17,7 +17,7 @@ This project was inspired by [Object Stream Community](https://www.objectstreamc
 - ✅️ [TRIPWIRE](https://web.strem.io/#/detail/series/tt44898531)
 - ✅ [CFMOT/ИНМТ](https://web.strem.io/#/detail/series/tt32641101)
 - ✅️ [Beautiful Ultimate Really Never Ending Realm (BURNER)](https://web.strem.io/#/detail/series/tt27471309)
-- ⏳️ Battle for Niche Internet Fame (BFNIF)
+- ✅️ [Battle for Niche Internet Fame (BFNIF)](https://web.strem.io/#/detail/series/tt38565544)
 - ✅ [The Daily Object Show](https://web.strem.io/#/detail/series/tt14743640)
 - ⏳️ Bean's Show
 - ✅ [The Historical And Nice Object Show (THANOS)](https://web.strem.io/#/detail/series/tt25967864)
