@@ -109,6 +109,11 @@ const showLinks = {
             "1": "tw-EVHk3btQ", "2": "M8iuZNQqQq4", "3": "8qhFJu6gMmg", "4": "INbL59UT6d4", "5": "LSI5trkX6B4"
         }
     },
+    "tt38565544": { // Battle For Niche Internet Fame (BFNIF) 
+        "1": {
+            "1": "PCouiQVzNjo", "2": "OVKKtU74VoE", "3": "Nr6thC_6eY8"
+        }
+    },
     "tt14743640": { // The Daily Object Show
         "1": {
             "1": "W1JElKF4JBI", "2": "Va52BbBZtqs", "3": "zv6rB0oivUM", "4": "dIxdBY-Hxk8", "5": "DYdf1ncu-a4"
