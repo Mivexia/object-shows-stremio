@@ -9,9 +9,6 @@ const builder = new addonBuilder({
     resources: ["stream"],
     types: ["series"], 
     catalogs: []
-      "stremioAddonsConfig": {
-    "issuer": "https://stremio-addons.net",
-    "signature": "eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..bpv4ty7QW5nONV7uyw6jSw.VD96Bde_W4kBemEL_Zi11XgL0uOe2spPlckL7BqsUBi3AQPSUSMWeIQm3hlPJTW9R7nTMFTWCs4JQQ_xawwrnX_m4vDnn1F1AOdWxYemYPlN2PITpN-q44gkhFcvwsbR.8MO7nYO1_a42rkfxmfFwPg"
 });
 
 // Reorganized to map by [IMDb_ID][Season][Episode]
